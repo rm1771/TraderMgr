@@ -1,0 +1,1 @@
+const kBrand = 'Teamwork Capital';
